@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>X-Value Digital Solution</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="images/logoonly.png"
+      sizes="32x32"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav">
+        <div class="nav-brand">
+          <div class="logo-placeholder">
+            <!-- Logo will go here -->
+            <img
+              src="images/horizontal.png"
+              alt="X-Value Digital Solution Logo"
+              class="logo"
+            />
+          </div>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <!-- Added company slogan above the main title -->
+          <div class="hero-slogan">
+            <span class="slogan-step">Target</span>
+            <i class="fas fa-arrow-right"></i>
+            <span class="slogan-step">Spark</span>
+            <i class="fas fa-arrow-right"></i>
+            <span class="slogan-step">Elevate</span>
+          </div>
+          <h1 class="hero-title">Elevate Your Digital Presence</h1>
+          <p class="hero-subtitle">
+            We transform businesses through strategic digital marketing,
+            creative content, and innovative solutions that drive real results.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Get Started</a>
+            <a href="#portfolio" class="btn btn-secondary">View Our Work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Digital Services</h2>
+          <p>
+            We offer comprehensive digital solutions to help your business
+            thrive in the digital landscape.
+          </p>
+        </div>
+
+        <!-- Regular Services -->
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-share-alt"></i>
+            </div>
+            <h3>Social Media Management</h3>
+            <p>
+              Complete social media strategy, content creation, and community
+              management across all platforms.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <h3>Social Media Advertising</h3>
+            <p>
+              Targeted ad campaigns on Facebook, Instagram, LinkedIn, TikTok,
+              and other social platforms.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Influencer Marketing</h3>
+            <p>
+              Connect with the right influencers to amplify your brand message
+              and reach new audiences.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-video"></i>
+            </div>
+            <h3>Video Production</h3>
+            <p>
+              Professional video recording, editing, and production for
+              marketing campaigns and content.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-palette"></i>
+            </div>
+            <h3>Graphic Design</h3>
+            <p>
+              Eye-catching visual designs for branding, marketing materials, and
+              digital content.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-code"></i>
+            </div>
+            <h3>Web Development</h3>
+            <p>
+              Custom websites and web applications built with modern
+              technologies and best practices.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-comments"></i>
+            </div>
+            <h3>Digital Consultation</h3>
+            <p>
+              Strategic guidance and expert advice to optimize your digital
+              marketing efforts.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <h3>Platform Management</h3>
+            <p>
+              Comprehensive management across various digital platforms and
+              marketing tools.
+            </p>
+          </div>
+        </div>
+
+        <!-- One-Time Services -->
+        <div class="one-time-services">
+          <h3 class="one-time-title">One-Time Services</h3>
+          <div class="one-time-grid">
+            <div class="one-time-card">
+              <div class="one-time-icon">
+                <i class="fas fa-calendar-alt"></i>
+              </div>
+              <h4>Event Coverage</h4>
+              <p>
+                Professional event documentation and live coverage for your
+                special occasions.
+              </p>
+            </div>
+
+            <div class="one-time-card">
+              <div class="one-time-icon">
+                <i class="fas fa-sync-alt"></i>
+              </div>
+              <h4>Social Media Refresh</h4>
+              <p>
+                Complete overhaul of your social media presence with fresh
+                content and strategy.
+              </p>
+            </div>
+
+            <div class="one-time-card">
+              <div class="one-time-icon">
+                <i class="fas fa-user-cog"></i>
+              </div>
+              <h4>Consultation & Setup</h4>
+              <p>
+                One-time consultation and complete account setup across all
+                platforms.
+              </p>
+            </div>
+
+            <div class="one-time-card">
+              <div class="one-time-icon">
+                <i class="fas fa-pen-fancy"></i>
+              </div>
+              <h4>Content Creation</h4>
+              <p>
+                Custom content creation package tailored to your brand and
+                audience.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="custom-proposal">
+          <p>
+            Need a custom solution? We create tailored packages for your
+            specific needs.
+          </p>
+          <div class="contact-badge">
+            <i class="fas fa-envelope"></i>
+            <span>Contact us for custom proposals</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Service Packages</h2>
+          <p>
+            Choose the perfect package for your business needs. All packages are
+            customizable and include detailed proposals sent directly to your
+            inbox.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <div class="package-card basic">
+            <div class="package-header">
+              <h3>TARGET</h3>
+              <div class="package-icon">
+                <i class="fas fa-rocket"></i>
+              </div>
+            </div>
+            <div class="package-content">
+              <p>
+                Perfect for startups and small businesses looking to establish
+                their digital presence.
+              </p>
+              <ul class="package-features">
+                <li><i class="fas fa-check"></i> Account Setup</li>
+                <li><i class="fas fa-check"></i> 4 Videos Per Month</li>
+                <li><i class="fas fa-check"></i> 3 Graphics Per Month</li>
+                <li><i class="fas fa-check"></i> 1 Platform To Manage</li>
+                <li>
+                  <i class="fas fa-check"></i> Monthly Content Calander &
+                  Scheduling
+                </li>
+                <li><i class="fas fa-check"></i> Consultation</li>
+              </ul>
+            </div>
+            <div class="package-footer">
+              <a href="#contact" class="btn btn-outline">Get Proposal</a>
+            </div>
+          </div>
+
+          <div class="package-card medium featured">
+            <div class="package-badge">Most Popular</div>
+            <div class="package-header">
+              <h3>SPARK</h3>
+              <div class="package-icon">
+                <i class="fas fa-star"></i>
+              </div>
+            </div>
+            <div class="package-content">
+              <p>
+                Ideal for growing businesses ready to scale their digital
+                marketing efforts.
+              </p>
+              <ul class="package-features">
+                <li><i class="fas fa-check"></i> Account Setup</li>
+                <li><i class="fas fa-check"></i> 8 Videos Per Month</li>
+                <li><i class="fas fa-check"></i> 10 Graphics Per Month</li>
+                <li><i class="fas fa-check"></i> 2-3 Platform To Manage</li>
+                <li><i class="fas fa-check"></i> Monitoring Comments & DMs</li>
+                <li>
+                  <i class="fas fa-check"></i> Monthly Content Calander &
+                  Scheduling
+                </li>
+                <li><i class="fas fa-check"></i> Monthly Performance Report</li>
+                <li><i class="fas fa-check"></i> Consultation</li>
+                <li><i class="fas fa-check"></i> 1 Online Ad</li>
+              </ul>
+            </div>
+            <div class="package-footer">
+              <a href="#contact" class="btn btn-primary">Get Proposal</a>
+            </div>
+          </div>
+
+          <div class="package-card platinum">
+            <div class="package-header">
+              <h3>ELEVATE</h3>
+              <div class="package-icon">
+                <i class="fas fa-crown"></i>
+              </div>
+            </div>
+            <div class="package-content">
+              <p>
+                Complete digital solution for established businesses seeking
+                maximum growth and impact.
+              </p>
+              <ul class="package-features">
+                <li><i class="fas fa-check"></i> Account Setup</li>
+                <li><i class="fas fa-check"></i> 10 Videos Per Month</li>
+                <li><i class="fas fa-check"></i> 15 Graphics Per Month</li>
+                <li><i class="fas fa-check"></i> 4-5 Platform To Manage</li>
+                <li><i class="fas fa-check"></i> Monitoring Comments & DMs</li>
+                <li>
+                  <i class="fas fa-check"></i> Monthly Content Calander &
+                  Scheduling
+                </li>
+                <li><i class="fas fa-check"></i> Monthly Performance Report</li>
+                <li><i class="fas fa-check"></i> Consultation</li>
+                <li><i class="fas fa-check"></i> 2 Online Ads</li>
+                <li><i class="fas fa-check"></i> 1 Website</li>
+              </ul>
+            </div>
+            <div class="package-footer">
+              <a href="#contact" class="btn btn-outline">Get Proposal</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="packages-note">
+          <div class="note-content">
+            <i class="fas fa-info-circle"></i>
+            <p>
+              All packages are fully customizable. Detailed pricing and
+              specifications will be sent to your inbox after consultation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Work</h2>
+          <p>
+            Check out our latest projects and creative solutions across various
+            platforms.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+          <div class="portfolio-item">
+            <div class="portfolio-image">
+              <img
+                src="/images/campaign.jpg?height=300&width=400"
+                alt="Social Media Campaign"
+              />
+            </div>
+            <div class="portfolio-content">
+              <h3>Social Media Campaigns</h3>
+              <p>Creative campaigns that drive engagement and conversions.</p>
+            </div>
+          </div>
+
+          <div class="portfolio-item">
+            <div class="portfolio-image">
+              <img
+                src="/images/Video.jpg?height=300&width=400"
+                alt="Video Production"
+              />
+            </div>
+            <div class="portfolio-content">
+              <h3>Video Production</h3>
+              <p>Professional video content for brands and businesses.</p>
+            </div>
+          </div>
+
+          <div class="portfolio-item">
+            <div class="portfolio-image">
+              <img
+                src="/images/graphics.jpg?height=300&width=400"
+                alt="Graphic Design"
+              />
+            </div>
+            <div class="portfolio-content">
+              <h3>Graphic Design</h3>
+              <p>Visual identity and branding solutions that stand out.</p>
+            </div>
+          </div>
+
+          <div class="portfolio-item">
+            <div class="portfolio-image">
+              <img
+                src="/images/web.jpg?height=300&width=400"
+                alt="Web Development"
+              />
+            </div>
+            <div class="portfolio-content">
+              <h3>Web Development</h3>
+              <p>
+                Modern, responsive websites that convert visitors to customers.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- <div class="social-links">
+          <p>See more of our work on:</p>
+          <div class="social-buttons">
+            <a href="#" class="social-btn youtube">
+              <i class="fab fa-youtube"></i>
+              <span>YouTube</span>
+            </a>
+            <a href="#" class="social-btn tiktok">
+              <i class="fab fa-tiktok"></i>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      -->
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>About X-Value Digital Solution</h2>
+            <p>
+              We're a passionate team of digital marketing experts, creative
+              professionals, and strategic thinkers dedicated to helping
+              businesses succeed in the digital world.
+            </p>
+            <p>
+              Our mission is to deliver exceptional value through innovative
+              digital solutions that drive real business results. From social
+              media management to web development, we're your trusted partner in
+              digital growth.
+            </p>
+            <div class="about-stats">
+              <div class="stat">
+                <h3>10+</h3>
+                <p>Projects Completed</p>
+              </div>
+              <div class="stat">
+                <h3>5+</h3>
+                <p>Happy Clients</p>
+              </div>
+              <div class="stat">
+                <h3>8</h3>
+                <p>Core Services</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img src="/images/img6.jpg?height=400&width=500" alt="Our Team" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Get In Touch</h2>
+          <p>
+            Ready to elevate your digital presence? Let's discuss your project
+            and create something amazing together.
+          </p>
+        </div>
+
+        <div class="contact-content">
+          <div class="contact-info">
+            <h3>Let's Start a Conversation</h3>
+            <p>
+              We'd love to hear about your project and discuss how we can help
+              you achieve your digital marketing goals.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <h4>Email Us</h4>
+                  <p>x.valuedigitals@gmail.com</p>
+                </div>
+              </div>
+              <div class="contact-method">
+                <i class="fas fa-phone"></i>
+                <div>
+                  <h4>Call Us</h4>
+                  <p>+251 989 936363</p>
+                  <p>+251 921 878712</p>
+                </div>
+              </div>
+              <div class="contact-method">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <h4>Address</h4>
+                  <p>Anywhere in Addis</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" onsubmit="handleSubmit(event)">
+            <div class="form-group">
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your Name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Your Phone Number"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <input
+                type="text"
+                id="company"
+                name="company"
+                placeholder="Company Name"
+              />
+            </div>
+            <div class="form-group">
+              <select id="service" name="service" required>
+                <option value="">Select a Service</option>
+                <option value="social-media">Social Media Management</option>
+                <option value="graphic-design">Graphic Design</option>
+                <option value="web-dev">Web Development</option>
+                <option value="consultation">Digital Consultation</option>
+                <option value="event">Event Coverage</option>
+                <option value="photo-video">Full Day Photo & Video</option>
+                <option value="refresh">Social Media Refresh</option>
+                <option value="setup">Consultation & Setup</option>
+                <option value="content-create">Content Creation</option>
+                <option value="custom-package">Custom Package</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Tell us about your project..."
+                rows="5"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="logo-placeholder">
+              <span class="logo-text">X-Value Digital Solution</span>
+            </div>
+            <p>
+              Transforming businesses through strategic digital marketing and
+              innovative solutions.
+            </p>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>Services</h4>
+              <ul>
+                <li><a href="#services">Social Media Management</a></li>
+                <li><a href="#services">Digital Advertising</a></li>
+                <li><a href="#services">Web Development</a></li>
+                <li><a href="#services">Graphic Design</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>Company</h4>
+              <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+
+            <div class="footer-column">
+              <h4>Follow Us</h4>
+              <div class="social-icons">
+                <a href="https://www.instagram.com/xvalue.et" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/251944764658" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.tiktok.com/@xvalue.et" target="_blank"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 X-Value Digital Solution. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
